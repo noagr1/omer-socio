@@ -1,0 +1,6 @@
+{
+  "name": "אתר התכוננות למבחן בסוציולוגיה",
+  "description": "פורטל לימודי המכיל כרטיסיות, משחקים וסימולטור מבחן לשינון והבנת מכלול המושגים וההגדרות של בחינת הבגרות בסוציולוגיה.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
